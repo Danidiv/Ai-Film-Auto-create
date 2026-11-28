@@ -1,0 +1,1 @@
+Phase 1 tables: projects, books, jobs, task_logs, approvals. Later: chapters, characters, locations, scripts, scenes, storyboards, assets, provider credentials, timeline tracks, exports. Store large media on disk and metadata in PostgreSQL.

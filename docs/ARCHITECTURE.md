@@ -1,0 +1,1 @@
+Local-first monorepo. React/Vite frontend, FastAPI API, PostgreSQL metadata, Redis/Celery jobs, local disk assets. Cloud video generation is added behind provider adapters in a later phase. Never expose provider secrets in frontend code.
